@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    font-family: Montserrat, Arial, sans-serif;
+    background-color: #fdf6f8;
+    text-align: center;
+    padding: 20px;
+}
+
+h2
+{
+    display: inline-block;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+#form_registro
+{
+    display: inline-block;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px 20px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+#form_registro input[type="text"]
+{
+    display: block;
+    width: 320px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+#form_registro input[type="submit"]
+{
+    background-color: #fff;
+    color: black;
+    padding: 8px 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: background-color 0.2s;
+}
+
+#form_registro input[type="submit"]:hover
+{
+    background-color: #ac5373;
+    color:white;
+}
+
+table
+{
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+table caption
+{
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+table th
+{
+    background-color: #763654;
+    color: #fff;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+}
+
+table td
+{
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    cursor:pointer;
+    background-color: white;
+}
+
+table tr:hover td
+{
+    background-color: #fbe1ea;
+}
+
+table input[type="submit"]
+{
+    background-color: #fff;
+    color: black;
+    padding: 5px 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+table input[type="submit"]:hover
+{
+    background-color: #ac5373;
+    color:white;
+}
+
+table td:nth-child(5)
+{
+    text-align: center;
+}
+
+table td:nth-child(6)
+{
+    text-align: center;
+}
+
+table form
+{
+    display: inline-block;
+}
