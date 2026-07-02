@@ -21,6 +21,16 @@ public class Servlet_Alumnos extends HttpServlet
     protected void processRequest(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException
     {
+        if (request.getSession().getAttribute("usuario") == null)
+        {
+            response.sendRedirect(request.getContextPath() + "/Sesion.jsp");
+            return;
+        }
+
+        response.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
+        response.setHeader("Pragma", "no-cache");
+        response.setDateHeader("Expires", 0);
+
         response.setContentType("text/html;charset=UTF-8");
         Alumno edit = null;
 
@@ -40,6 +50,7 @@ public class Servlet_Alumnos extends HttpServlet
                 dao.agregar(alumno);
 
                 request.setAttribute("edit", edit);
+                request.setAttribute("vista", "bienvenida");
 
                 RequestDispatcher rd = getServletContext().getRequestDispatcher("/alumnos.jsp");
                 rd.forward(request, response);
@@ -66,6 +77,7 @@ public class Servlet_Alumnos extends HttpServlet
 
                 edit = null;
                 request.setAttribute("edit", edit);
+                request.setAttribute("vista", "bienvenida");
 
                 RequestDispatcher rd = getServletContext().getRequestDispatcher("/alumnos.jsp");
                 rd.forward(request, response);
@@ -83,6 +95,7 @@ public class Servlet_Alumnos extends HttpServlet
             else
             {
                 request.setAttribute("edit", edit);
+                request.setAttribute("vista", "bienvenida");
 
                 RequestDispatcher rd = getServletContext().getRequestDispatcher("/alumnos.jsp");
                 rd.forward(request, response);
